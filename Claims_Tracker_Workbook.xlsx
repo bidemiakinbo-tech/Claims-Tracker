@@ -1,0 +1,224 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+          xmlns:o="urn:schemas-microsoft-com:office:office"
+          xmlns:x="urn:schemas-microsoft-com:office:excel"
+          xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+          xmlns:html="http://www.w3.org/TR/REC-html40">
+  <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+    <Author>bidemiakinbo-tech</Author>
+    <LastAuthor>bidemiakinbo-tech</LastAuthor>
+    <Created>2026-08-02T00:00:00Z</Created>
+    <Company></Company>
+    <Version>1.0</Version>
+  </DocumentProperties>
+  <Styles>
+    <Style ss:ID="Header">
+      <Font ss:Bold="1"/>
+      <Alignment ss:Vertical="Center" ss:Horizontal="Center"/>
+    </Style>
+    <Style ss:ID="Date">
+      <NumberFormat ss:Format="DD-MMM-YYYY"/>
+    </Style>
+    <Style ss:ID="Table">
+      <Alignment ss:Vertical="Center"/>
+    </Style>
+  </Styles>
+
+  <!-- Sheet 1: Master Claims Tracker -->
+  <Worksheet ss:Name="Master Claims Tracker">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">S/N</Data></Cell>
+        <Cell><Data ss:Type="String">Claim Number</Data></Cell>
+        <Cell><Data ss:Type="String">Policy Number</Data></Cell>
+        <Cell><Data ss:Type="String">Certificate Number</Data></Cell>
+        <Cell><Data ss:Type="String">Client Code</Data></Cell>
+        <Cell><Data ss:Type="String">Insured Name</Data></Cell>
+        <Cell><Data ss:Type="String">Broker</Data></Cell>
+        <Cell><Data ss:Type="String">Branch</Data></Cell>
+        <Cell><Data ss:Type="String">Business Unit</Data></Cell>
+        <Cell><Data ss:Type="String">Product Class</Data></Cell>
+        <Cell><Data ss:Type="String">Claim Type</Data></Cell>
+        <Cell><Data ss:Type="String">Cause of Loss</Data></Cell>
+        <Cell><Data ss:Type="String">Date of Loss</Data></Cell>
+        <Cell><Data ss:Type="String">Date Notified</Data></Cell>
+        <Cell><Data ss:Type="String">Date Registered</Data></Cell>
+        <Cell><Data ss:Type="String">Loss Location</Data></Cell>
+        <Cell><Data ss:Type="String">Description of Loss</Data></Cell>
+        <Cell><Data ss:Type="String">Initial Estimate</Data></Cell>
+        <Cell><Data ss:Type="String">Sum Insured</Data></Cell>
+        <Cell><Data ss:Type="String">Reserve Raised</Data></Cell>
+        <Cell><Data ss:Type="String">Current Reserve</Data></Cell>
+        <Cell><Data ss:Type="String">Amount Claimed</Data></Cell>
+        <Cell><Data ss:Type="String">Amount Recommended</Data></Cell>
+        <Cell><Data ss:Type="String">Amount Approved</Data></Cell>
+        <Cell><Data ss:Type="String">Amount Paid</Data></Cell>
+        <Cell><Data ss:Type="String">Outstanding Amount</Data></Cell>
+        <Cell><Data ss:Type="String">Claims Officer</Data></Cell>
+        <Cell><Data ss:Type="String">Technical Reviewer</Data></Cell>
+        <Cell><Data ss:Type="String">Claims Manager</Data></Cell>
+        <Cell><Data ss:Type="String">Broker Contact</Data></Cell>
+        <Cell><Data ss:Type="String">Loss Adjuster</Data></Cell>
+        <Cell><Data ss:Type="String">Surveyor</Data></Cell>
+        <Cell><Data ss:Type="String">Solicitor</Data></Cell>
+        <Cell><Data ss:Type="String">Recovery Agent</Data></Cell>
+        <Cell><Data ss:Type="String">Reinsurer</Data></Cell>
+        <Cell><Data ss:Type="String">Coinsurer</Data></Cell>
+        <Cell><Data ss:Type="String">Acknowledgement Sent</Data></Cell>
+        <Cell><Data ss:Type="String">Documents Requested</Data></Cell>
+        <Cell><Data ss:Type="String">Documents Received</Data></Cell>
+        <Cell><Data ss:Type="String">Survey Assigned</Data></Cell>
+        <Cell><Data ss:Type="String">Survey Completed</Data></Cell>
+        <Cell><Data ss:Type="String">Adjuster Assigned</Data></Cell>
+        <Cell><Data ss:Type="String">Adjuster Report Received</Data></Cell>
+        <Cell><Data ss:Type="String">Liability Decision</Data></Cell>
+        <Cell><Data ss:Type="String">Approval Date</Data></Cell>
+        <Cell><Data ss:Type="String">Payment Approval</Data></Cell>
+        <Cell><Data ss:Type="String">Payment Date</Data></Cell>
+        <Cell><Data ss:Type="String">Settlement Date</Data></Cell>
+        <Cell><Data ss:Type="String">Recovery Initiated</Data></Cell>
+        <Cell><Data ss:Type="String">Recovery Completed</Data></Cell>
+        <Cell><Data ss:Type="String">Closure Date</Data></Cell>
+        <Cell><Data ss:Type="String">Current Status</Data></Cell>
+        <Cell><Data ss:Type="String">Next Action</Data></Cell>
+        <Cell><Data ss:Type="String">Responsible Officer</Data></Cell>
+        <Cell><Data ss:Type="String">Next Action Due Date</Data></Cell>
+        <Cell><Data ss:Type="String">Priority</Data></Cell>
+        <Cell><Data ss:Type="String">Claim Age</Data></Cell>
+        <Cell><Data ss:Type="String">Days at Current Stage</Data></Cell>
+        <Cell><Data ss:Type="String">Settlement Days</Data></Cell>
+        <Cell><Data ss:Type="String">SLA</Data></Cell>
+        <Cell><Data ss:Type="String">SLA Status</Data></Cell>
+        <Cell><Data ss:Type="String">Remarks</Data></Cell>
+      </Row>
+      <!-- No sample data rows as requested -->
+    </Table>
+  </Worksheet>
+
+  <!-- Sheet 2: Claims Action Log -->
+  <Worksheet ss:Name="Claims Action Log">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">Date</Data></Cell>
+        <Cell><Data ss:Type="String">Claim Number</Data></Cell>
+        <Cell><Data ss:Type="String">Officer</Data></Cell>
+        <Cell><Data ss:Type="String">Action Taken</Data></Cell>
+        <Cell><Data ss:Type="String">Next Action</Data></Cell>
+        <Cell><Data ss:Type="String">Due Date</Data></Cell>
+        <Cell><Data ss:Type="String">Status</Data></Cell>
+        <Cell><Data ss:Type="String">Remarks</Data></Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+
+  <!-- Sheet 3: Dashboard (placeholders for PivotTable/Charts) -->
+  <Worksheet ss:Name="Dashboard">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">Executive Dashboard</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">KPIs and PivotTables should be built from the "Master Claims Tracker" table (tblClaims).</Data></Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+
+  <!-- Sheet 4: Reference Lists -->
+  <Worksheet ss:Name="Reference Lists">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">Status</Data></Cell>
+        <Cell><Data ss:Type="String">Priority</Data></Cell>
+        <Cell><Data ss:Type="String">Claim Types</Data></Cell>
+        <Cell><Data ss:Type="String">Branches</Data></Cell>
+        <Cell><Data ss:Type="String">Business Units</Data></Cell>
+        <Cell><Data ss:Type="String">Officers</Data></Cell>
+        <Cell><Data ss:Type="String">Adjusters</Data></Cell>
+        <Cell><Data ss:Type="String">Surveyors</Data></Cell>
+        <Cell><Data ss:Type="String">Solicitors</Data></Cell>
+        <Cell><Data ss:Type="String">Reinsurers</Data></Cell>
+        <Cell><Data ss:Type="String">Coinsurers</Data></Cell>
+        <Cell><Data ss:Type="String">Brokers</Data></Cell>
+        <Cell><Data ss:Type="String">Recovery Agents</Data></Cell>
+        <Cell><Data ss:Type="String">Departments</Data></Cell>
+      </Row>
+      <!-- Lists left empty for maintenance -->
+    </Table>
+  </Worksheet>
+
+  <!-- Sheet 5: Stakeholders -->
+  <Worksheet ss:Name="Stakeholders">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">Name</Data></Cell>
+        <Cell><Data ss:Type="String">Company</Data></Cell>
+        <Cell><Data ss:Type="String">Role</Data></Cell>
+        <Cell><Data ss:Type="String">Phone</Data></Cell>
+        <Cell><Data ss:Type="String">Email</Data></Cell>
+        <Cell><Data ss:Type="String">Active</Data></Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+
+  <!-- Sheet 6: SLA Matrix -->
+  <Worksheet ss:Name="SLA Matrix">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">Claim Type</Data></Cell>
+        <Cell><Data ss:Type="String">Target Days</Data></Cell>
+      </Row>
+      <!-- Example rows can be added by maintainers -->
+    </Table>
+  </Worksheet>
+
+  <!-- Sheet 7: Lookup Tables -->
+  <Worksheet ss:Name="Lookup Tables">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">Lookup Name</Data></Cell>
+        <Cell><Data ss:Type="String">Definition / Formula</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">Claim Age</Data></Cell>
+        <Cell><Data ss:Type="String">=IF([@Date Notified]="", "", TODAY()-[@Date Notified])</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">Settlement Days</Data></Cell>
+        <Cell><Data ss:Type="String">=IF([@Settlement Date]="", "", [@Settlement Date]-[@Date Notified])</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">SLA Lookup</Data></Cell>
+        <Cell><Data ss:Type="String">=XLOOKUP([@Claim Type], 'SLA Matrix'!A:A, 'SLA Matrix'!B:B)</Data></Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+
+  <!-- Sheet 8: Instructions -->
+  <Worksheet ss:Name="Instructions">
+    <Table>
+      <Row ss:StyleID="Header">
+        <Cell><Data ss:Type="String">Instructions</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">1. How to register a new claim: Insert a new row in "Master Claims Tracker" and complete mandatory fields (Claim Number, Date Notified, Branch, Claim Type, Claims Officer).</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">2. How to update workflow stages: Update the appropriate workflow date columns (Survey Assigned, Survey Completed, Adjuster Report Received, Liability Decision, Approval Date, Settlement Date) and set Current Status.</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">3. How to record actions in the Action Log: Add a row in "Claims Action Log" for every activity, include Due Date and Status.</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">4. How to maintain stakeholder lists: Use the "Stakeholders" sheet to add/edit contacts; use these lists for data validation sources.</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">5. How to use dashboard slicers and filters: Build PivotTables from the table on "Master Claims Tracker" and add slicers for Year, Month, Branch, Broker, Officer, Claim Type, Status, Business Unit.</Data></Cell>
+      </Row>
+      <Row>
+        <Cell><Data ss:Type="String">6. Date format: Use DD-MMM-YYYY for all date fields. Mandatory fields: Claim Number, Date Notified, Branch, Claim Type, Claims Officer.</Data></Cell>
+      </Row>
+    </Table>
+  </Worksheet>
+
+</Workbook>
